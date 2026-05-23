@@ -1,0 +1,27 @@
+﻿{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:5025",
+      "commandLineArgs": "--Portal:Title=\"CampusHub Command Line Portal\" --FeatureFlags:CommandLineDiagnostics=true",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Portal__SupportEmail": "env-support@campushub.local"
+      }
+    },
+    "https": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "https://localhost:7123;http://localhost:5025",
+      "commandLineArgs": "--Portal:Title=\"CampusHub Command Line Portal\" --FeatureFlags:CommandLineDiagnostics=true",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Portal__SupportEmail": "env-support@campushub.local"
+      }
+    }
+  }
+}

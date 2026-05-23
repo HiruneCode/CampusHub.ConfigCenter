@@ -1,0 +1,12 @@
+# key on one line, value on the next meaningful line
+Custom:WelcomeMessage
+Configuration center loaded custom text settings
+
+Custom:Maintainer
+CampusHub IT laboratory
+
+Portal:Semester
+Custom Provider Semester
+
+FeatureFlags:CustomProviderEnabled
+true
